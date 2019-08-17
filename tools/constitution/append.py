@@ -32,6 +32,9 @@ What it does:
 The 2019 Document itself (English translation, 2019 and 2020 versions) and the 2020 amendment are not
 touched. No consolidated Arabic text is written: the copy of No. 1960 lacks the items between (ت) and
 (ظ) of article 2 (see the folder README).
+
+The Arabic official text of the 2019 Document itself, one file per article, in its 2019 version and as
+amended in 2020, is written and committed by charter_ar.py next to this script (see its docstring).
 """
 from __future__ import annotations
 

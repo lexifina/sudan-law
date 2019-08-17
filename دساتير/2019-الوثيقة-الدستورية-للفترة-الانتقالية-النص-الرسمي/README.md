@@ -1,0 +1,10 @@
+# الوثيقة الدستورية للفترة الانتقالية لسنة 2019: النص الرسمي
+
+Constitutional Document for the Transitional Period 2019, Arabic official text, one file per article, as printed in the Official Gazette of the Republic of Sudan No. 1895 of 3 October 2019 (الجريدة الرسمية، العدد 1895).
+
+- Version: as signed on 17 August 2019; in force from 2019-08-17. 78 articles.
+- In force: from signature, 17 August 2019 (article 1); promulgated by Constitutional Decree No. 38 of 2019, printed before the Document in the same Gazette issue. The 2020 amendment is in force from its signature (its article 1); its certificate of adoption is dated 18 October 2020 (1 Rabi' al-Awwal 1442).
+- Sources: https://www.moj.gov.sd/files/download/144 (sha256 `5f00ca832534dff9a2dffe38990c1056f94a9b1a13a63a813b1101d6d83b97b9`) and https://www.moj.gov.sd/files/download/226 (sha256 `b92f17ef2411eedeaba969749acae8ec0fede2cc2e6d228bcb881c549b470805`), Ministry of Justice, retrieved 2026-12-10. Both PDFs are scans with no text layer.
+- Text: transcribed from the scan in `tools/constitution/charter-2019-08-17-ar.md` (sha256 `95e8389b08b1cd63af80fcda8f589f1677518f61144488b3dbdcc88bf105eb61`) and checked word by word against independent tesseract (ara) readings of the same pages; words none of the readings caught (lines under signatures and underlined headings) were read from the page images. The 2020 changes are applied by `tools/constitution/charter_ar.py` from the amending text transcribed in `tools/constitution/amendment-2020-10-18-ar.md`. Short-vowel and tanween marks and justification tatweel are not reproduced; spelling and Arabic-Indic digits as printed.
+- Files: `ديباجة.md`, `فصل-NN.md` (chapter headings), `مادة-NNN.md`, `توقيعات.md`, as in the English folder `دساتير/2019-الوثيقة-الدستورية-للفترة-الانتقالية/`. Some articles have no heading in the Gazette (32-34, 39-41, 68-78).
+- The 2025 amendments (Gazette Nos. 1960 and 1963) are held as their own folders and not applied here: the copy of No. 1960 lacks a page (see its README).
