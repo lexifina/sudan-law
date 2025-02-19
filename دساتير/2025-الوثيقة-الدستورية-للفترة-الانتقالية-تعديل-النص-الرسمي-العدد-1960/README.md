@@ -1,0 +1,13 @@
+# الوثيقة الدستورية للفترة الانتقالية (تعديل) لسنة 2025: النص الرسمي
+
+Constitutional Document for the Transitional Period (Amendment) 2025, Arabic official text, as printed in the Official Gazette of the Republic of Sudan, special issue No. 1960 of 15 March 2025 (الجريدة الرسمية، العدد 1960 (15 مارس 2025)).
+
+- Adopted: joint meeting of the Sovereignty Council and the Council of Ministers, session No. 2, 19 February 2025 (20 Sha'ban 1446); in force from its signature (article 1). Dated here 2025-02-19, the date of the certificate signed by the President of the Sovereignty Council.
+- What it does: adds articles 6A, 6B, 33A, 33B, 34A, 39A and a new article 79; replaces articles 7, 11, 15, 35 and 37 and chapter 7 (articles 24 and 25); amends articles 8, 10, 12, 14, 16, 17, 18, 19, 22, 36, 38, 39, 69 and 78; repeals articles 71, 72 and 74.
+- Source: https://www.moj.gov.sd/files/download/425 (Ministry of Justice), retrieved 2026-12-10; sha256 `ae76233c736c4c8b7ad8b5ded36a93e60bd5b770d0db738a3be3acd6fdfc9f16`. The PDF is a scan with no text layer.
+- Text: transcribed from the scan in `tools/constitution/amendment-2025-02-19.md` (sha256 `ad7c85e10cc618c7a5977f4400de69432c35dc0aaf779de89dc19b9292c3c41e`), checked word by word against an OCR reading of the same pages; `tools/constitution/append.py` writes this folder from it. Spelling, quotation marks and Arabic-Indic digits as printed.
+- Files: `ديباجة.md`, `مادة-001.md`, `مادة-002.md`, one `مادة-002-بند-NN-<label>.md` per item of article 2 in printed order, `شهادة.md` (31 files).
+- Amends: `دساتير/2019-الوثيقة-الدستورية-للفترة-الانتقالية/` (there in English translation, as amended in 2020). No consolidated Arabic text of the Document is in the repository yet, and no English translation of the 2025 amendments was found.
+- Gap in the source: the copy goes from page 13, which ends inside item (ت) (new article 39A, at its clause (2)(هـ)), to page 14, which opens with "(ثانيا) يعاد ترقيم البنود تبعاً لذلك." Items (ث), (خ), (ذ) and (ض) and the start of the item that line belongs to are not printed in it, though the pages are numbered in sequence; that line is kept as `مادة-002-بند-23-تابع.md`. The items run in article order, so the missing ones fall between article 39A and article 69. Page 14 labels the item repealing articles 71, 72 and 74 "(ت)" a second time.
+- Numbering: item (أ ج) adds a new article 79 after article 78, while the 2020 amendment had already added articles 79 and 80; the instrument does not say how the two relate.
+- Not the constitution of the State: the "Founding Constitution" signed in March 2025 by the Tasis alliance led by the Rapid Support Forces, for a parallel government. It is not in this repository.
