@@ -1,0 +1,101 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "Art. 42(2)",
+      "note": "Article 42(2) incorporates the ratified international and regional human rights instruments without naming them; the instruments with a recorded ratification or accession are listed under ratified_instruments (OHCHR treaty body database; African Union list for the African Charter).",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    }
+  ],
+  "ratified_instruments": [
+    {
+      "instrument": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+      "abbreviation": "CAT",
+      "signature": "04 Jun 1986",
+      "ratification": "10 Aug 2021",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "International Covenant on Civil and Political Rights",
+      "abbreviation": "CCPR",
+      "signature": "",
+      "ratification": "18 Mar 1986",
+      "mode": "accession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Convention for the Protection of All Persons from Enforced Disappearance",
+      "abbreviation": "CED",
+      "signature": "",
+      "ratification": "10 Aug 2021",
+      "mode": "accession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "International Convention on the Elimination of All Forms of Racial Discrimination",
+      "abbreviation": "CERD",
+      "signature": "",
+      "ratification": "21 Mar 1977",
+      "mode": "accession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "International Covenant on Economic, Social and Cultural Rights",
+      "abbreviation": "CESCR",
+      "signature": "",
+      "ratification": "18 Mar 1986",
+      "mode": "accession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Convention on the Rights of the Child",
+      "abbreviation": "CRC",
+      "signature": "24 Jul 1990",
+      "ratification": "03 Aug 1990",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflict",
+      "abbreviation": "CRC-OP-AC",
+      "signature": "09 May 2002",
+      "ratification": "26 Jul 2005",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Optional Protocol to the Convention on the Rights of the Child on the sale of children child prostitution and child pornography",
+      "abbreviation": "CRC-OP-SC",
+      "signature": "",
+      "ratification": "02 Nov 2004",
+      "mode": "accession",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Convention on the Rights of Persons with Disabilities",
+      "abbreviation": "CRPD",
+      "signature": "30 Mar 2007",
+      "ratification": "24 Apr 2009",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "Optional protocol to the Convention on the Rights of Persons with Disabilities",
+      "abbreviation": "CRPD-OP",
+      "signature": "YES",
+      "ratification": "24 Apr 2009",
+      "mode": "ratification",
+      "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=165&Lang=EN"
+    },
+    {
+      "instrument": "African Charter on Human and Peoples' Rights",
+      "abbreviation": "ACHPR",
+      "signature": "1982-09-03",
+      "ratification": "1986-02-18",
+      "deposited": "1986-03-11",
+      "mode": "ratification",
+      "source": "https://au.int/sites/default/files/treaties/36390-sl-african_charter_on_human_and_peoples_rights_2.pdf"
+    }
+  ]
+}

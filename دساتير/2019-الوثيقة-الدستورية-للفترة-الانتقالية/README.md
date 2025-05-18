@@ -1,0 +1,1 @@
+`notes.json`: the human-rights instruments Sudan has ratified or acceded to, which Article 42(2) makes part of the Bill of Rights (OHCHR treaty body database; African Union list), rebuilt by `tools/constitution/ratified_list.py`.
