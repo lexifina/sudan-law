@@ -1,0 +1,17 @@
+{
+ "corpus": "sd/national/acts",
+ "path": "sudan/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Ministry of Justice of Sudan (وزارة العدل)",
+ "name": "Sudan",
+ "code": "SD",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2015-03-30 to 2015-03-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2015-03-30",
+ "record_to": "2026-10-28",
+ "checked_on": "2026-10-28",
+ "record_note": "Publisher: Ministry of Justice of Sudan (وزارة العدل).",
+ "in_force_trailer": "In-force"
+}
