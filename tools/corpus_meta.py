@@ -46,5 +46,5 @@ def build(acts, report, cached):
             'Footnote markers are dropped from the text; the amending laws they name are listed in the version note, not credited, because the edition gives no dates per change.',
             'The 2019 Constitutional Charter and its 2020 and 2025 amendments are left out: the official gazette PDFs (moj.gov.sd files 144, 226, 425) are scans with no usable text layer, and OCR is not used. The WIPO Lex English text is an International IDEA translation, not official.',
         ],
-        'ai_use': ['Claude Code (claude-opus-5-5) wrote fetch.py and parse.py; no model wrote or edited legal text.'],
+        'ai_use': ['An AI model wrote fetch.py and parse.py; no model wrote or edited legal text.'],
     }
